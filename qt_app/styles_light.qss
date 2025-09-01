@@ -1,0 +1,13 @@
+#Root { background: #F4F7FB; }
+#Card { background: #FFFFFF; border-radius: 18px; border: 1px solid rgba(0,0,0,0.08); }
+#Title { color: #0F2347; font-weight: 600; margin-top: 4px; }
+#Footer { color: #E4002B; font-size: 12px; margin-top: 6px; }
+#Status { color: #0F2347; }
+QLineEdit#Field { padding: 10px 12px; border: 1px solid #C7D3E0; border-radius: 12px; background: #FFFFFF; color: #0F2347; }
+QLineEdit#Field:focus { border: 1px solid #0F2347; background: #FFFFFF; }
+QPushButton#PrimaryButton { background-color: #E4002B; color: white; border: none; border-radius: 14px; font-weight: 600; }
+QPushButton#PrimaryButton:hover { background-color: #f2163e; }
+QPushButton#PrimaryButton:pressed { background-color: #c00024; }
+
+QPushButton:flat { color: #0F2347; font-weight: 600; padding: 6px 10px; border: none; }
+QPushButton:flat:hover { color: #16356e; text-decoration: underline; }

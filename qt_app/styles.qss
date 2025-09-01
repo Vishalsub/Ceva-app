@@ -1,0 +1,101 @@
+/* CEVA palette */
+:root { /* not used, for reference */ }
+/* Background */
+#Root { background: #001A4B; }
+
+/* Card */
+#Card {
+  background: #FFFFFF;
+  border-radius: 18px;
+  border: 1px solid rgba(0,0,0,0.06);
+}
+
+/* Title */
+#Title { color: #001A4B; font-weight: 600; margin-top: 4px; }
+#Footer { color: #E4002B; font-size: 12px; margin-top: 6px; }
+#Status { color: #001A4B; }
+
+/* Line edits */
+QLineEdit#Field {
+  padding: 10px 12px;
+  border: 1px solid #CCD6E0;
+  border-radius: 12px;
+  background: #F6F9FF;
+  color: #001A4B;
+}
+QLineEdit#Field:focus { border: 1px solid #001A4B; background: #FFFFFF; }
+
+/* Primary button */
+QPushButton#PrimaryButton {
+  background-color: #E4002B;
+  color: white;
+  border: none;
+  border-radius: 14px;
+  font-weight: 600;
+}
+QPushButton#PrimaryButton:hover { background-color: #f2163e; }
+QPushButton#PrimaryButton:pressed { background-color: #c00024; }
+
+
+#Sidebar {
+  background: #001A4B;
+  color: white;
+}
+
+QPushButton#SidebarButton {
+  background: transparent;
+  color: white;
+  text-align: left;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+QPushButton#SidebarButton:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+QPushButton#SidebarButton:pressed {
+  background: rgba(255,255,255,0.25);
+}
+
+#Topbar {
+  background: #001A4B;
+  color: white;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+#Status {
+  color: white;
+  font-weight: 500;
+}
+
+QPushButton#ModeToggle {
+  background: #E4002B;
+  color: white;
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-weight: 500;
+}
+QPushButton#ModeToggle:checked {
+  background: #0E9F6E; /* green when Real Robot */
+}
+
+
+#CameraPreview {
+  background: #0E1D3A;
+  color: white;
+  border-radius: 10px;
+  border: 1px solid #233A63;
+  font-size: 13px;
+}
+
+QComboBox {
+  padding: 4px 6px;
+  border: 1px solid #021222ff;
+  border-radius: 6px;
+}
+
+QPushButton {
+  padding: 6px 12px;
+}
